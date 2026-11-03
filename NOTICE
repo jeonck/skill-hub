@@ -98,6 +98,11 @@ skills/brutal-code-reviewer is copied from
 https://github.com/premdevai/brutal-claude-skills and is licensed under the MIT
 License, keeping a copy of the repository LICENSE.
 
+skills/teach is copied from https://github.com/mattpocock/skills
+(skills/productivity/teach, Copyright (c) Matt Pocock) and is licensed under the
+MIT License, keeping a copy of the repository LICENSE. Only that one skill is
+mirrored, not the rest of the repository.
+
 skills/insane-search is copied from https://github.com/fivetaku/insane-search
 (Copyright (c) 2026 fivetaku) and is licensed under the MIT License, keeping its
 LICENSE and DISCLAIMER. It is a dual-use web-fetch tool for public content; its

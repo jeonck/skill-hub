@@ -1181,6 +1181,19 @@
       "origin": "jeonck",
       "output_language": "en"
     },
+    "teach": {
+      "title": "Teach",
+      "category": "Research",
+      "summary": "Turn the current directory into a multi-session teaching workspace for learning a topic: a MISSION.md that states why you want to learn it, a resources list, beautiful single-file HTML lessons, printable reference sheets and learning records that set your next step. Built on retrieval practice, spacing and interleaving. Slash-command only — run /teach.",
+      "tags": [
+        "learning",
+        "teaching",
+        "spaced-repetition",
+        "lessons"
+      ],
+      "origin": "mattpocock",
+      "output_language": "en"
+    },
     "term-comparison-pipeline": {
       "title": "Term Comparison Pipeline",
       "summary": "On-demand comparison posts — add one line like \"REST vs GraphQL\" to a file, and the push triggers Claude to generate an SVG diagram plus comparison table and deploy it. No cron, no fallback content.",

@@ -261,6 +261,8 @@ ICONS: dict[str, str] = {
     "search-unlock": '<circle cx="10" cy="10" r="6"/><path d="M14.5 14.5L20 20"/>'
                      '<rect x="7.8" y="9.3" width="4.4" height="3.4" rx="0.6"/>'
                      '<path d="M8.8 9.3V8.2a1.2 1.2 0 012.2-.7"/>',
+    "mortarboard": '<path d="M12 4L2.5 9 12 14l9.5-5z"/><path d="M6 11.2v4.3c0 1.3 2.7 2.7 6 2.7s6-1.4 6-2.7v-4.3"/>'
+                   '<path d="M21.5 9v5.5"/>',
     # ---- structure / infra
     "network": '<circle cx="12" cy="5" r="2.2"/><circle cx="5" cy="18.5" r="2.2"/>'
                '<circle cx="19" cy="18.5" r="2.2"/><path d="M12 7.2v4.3M12 11.5L6.4 16.7"/>'
@@ -292,6 +294,7 @@ ICONS: dict[str, str] = {
 
 # Skill slug -> icon key. Every skill in the catalog must appear here.
 SKILL_ICONS: dict[str, str] = {
+    "teach": "mortarboard",
     "anatomy": "exploded-view",
     "cybersecurity": "shield-scan",
     "council": "interrogate",
