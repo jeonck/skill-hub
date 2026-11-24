@@ -94,6 +94,8 @@ ICONS: dict[str, str] = {
     "exploded-view": '<path d="M12 3l7 4v4l-7 4-7-4V7z"/>'
                      '<path d="M12 11v9"/><path d="M5 7l7 4 7-4"/>'
                      '<path d="M5 15.5l3 1.7M19 15.5l-3 1.7"/>',
+    "hero-screen": '<rect x="2.5" y="4" width="19" height="16" rx="2"/><path d="M2.5 8h19"/>'
+                   '<path d="M6.5 12.5h11"/><path d="M6.5 16h7"/>',
     # ---- review / browser control
     "review-comment": '<path d="M4 5.5h10M4 9.5h7M4 13.5h5"/>'
                       '<path d="M13.5 20.5l-3.2 1 1-3.2 6.1-6.1a1.6 1.6 0 012.2 2.2l-6.1 6.1z"/>',
@@ -294,6 +296,7 @@ ICONS: dict[str, str] = {
 
 # Skill slug -> icon key. Every skill in the catalog must appear here.
 SKILL_ICONS: dict[str, str] = {
+    "gemini-frontend-design": "hero-screen",
     "teach": "mortarboard",
     "anatomy": "exploded-view",
     "cybersecurity": "shield-scan",

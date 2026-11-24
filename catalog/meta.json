@@ -637,6 +637,20 @@
       "origin": "leopard627",
       "output_language": "ko"
     },
+    "gemini-frontend-design": {
+      "title": "Gemini Frontend Design",
+      "summary": "Google Gemini's own frontend design checklist — commit to a tailored visual direction instead of the default beige/dark-neon reflex, match the opening screen to the format (skip the hero on docs/dashboards, abandon the 50/50 hero template when one is earned), 3-font-size typography discipline, and a pre-delivery checklist that screenshots desktop + mobile before calling it done.",
+      "category": "Design & UI",
+      "tags": [
+        "frontend",
+        "web-design",
+        "anti-slop",
+        "typography",
+        "checklist"
+      ],
+      "origin": "google-gemini",
+      "output_language": "en"
+    },
     "github-sponsors": {
       "title": "GitHub Sponsors Button",
       "summary": "Add a GitHub Sponsors funding button to any static site — Hugo, Jekyll, Docusaurus or plain HTML — including the FUNDING.yml wiring.",

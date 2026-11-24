@@ -35,6 +35,12 @@ cf64e70 and are likewise licensed under the Apache License, Version 2.0, each
 keeping a copy of that repository's LICENSE. Only the two SKILL.md files are
 mirrored; the `ocr` CLI itself is installed from npm.
 
+skills/gemini-frontend-design is copied from
+https://github.com/google-gemini/demolab (Google Gemini team) at commit
+cd0c1f8 and is likewise licensed under the Apache License, Version 2.0,
+keeping a copy of that repository's LICENSE. A single self-contained
+SKILL.md; nothing else from that repo is mirrored.
+
 A copy of the Apache License 2.0 is available at
 http://www.apache.org/licenses/LICENSE-2.0
 
