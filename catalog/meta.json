@@ -549,6 +549,19 @@
       "origin": "jeonck",
       "output_language": "en"
     },
+    "dual-axis-skill-reviewer": {
+      "title": "Dual-Axis Skill Reviewer",
+      "category": "Dev Tooling",
+      "summary": "Score skills reproducibly on two axes — deterministic code checks (structure, scripts, tests, execution safety) plus an LLM deep review — then gate on a threshold such as 90+ and list concrete fixes for low scorers. Works on any project via --project-root. It runs the target skill's tests, so vet unknown skills first.",
+      "tags": [
+        "skills",
+        "review",
+        "scoring",
+        "quality"
+      ],
+      "origin": "tradermonty",
+      "output_language": "en"
+    },
     "eli5": {
       "title": "ELI5",
       "summary": "Explain any topic, code, concept or error to a named audience — a five-year-old, a manager, a parent, a new engineer — matching vocabulary, analogies and depth to who is actually listening. Triggers on \"explain like I'm…\", \"dumb it down\", \"how do I tell my boss…\".",
@@ -1341,6 +1354,19 @@
         "workflow"
       ],
       "origin": "obra",
+      "output_language": "en"
+    },
+    "vetting-agent-extensions": {
+      "title": "Vetting Agent Extensions",
+      "category": "Dev Tooling",
+      "summary": "Decide whether a skill, plugin or MCP server is safe to install before you trust it — what its content can do once loaded into a model's context, what its config runs on startup, and whether it could steer the agent or exfiltrate work. Point it at a repo that ships a SKILL.md, .mcp.json or plugin.json.",
+      "tags": [
+        "security",
+        "vetting",
+        "skills",
+        "mcp"
+      ],
+      "origin": "trilwu",
       "output_language": "en"
     },
     "video-shotcraft": {

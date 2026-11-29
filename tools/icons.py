@@ -265,6 +265,12 @@ ICONS: dict[str, str] = {
                      '<path d="M8.8 9.3V8.2a1.2 1.2 0 012.2-.7"/>',
     "mortarboard": '<path d="M12 4L2.5 9 12 14l9.5-5z"/><path d="M6 11.2v4.3c0 1.3 2.7 2.7 6 2.7s6-1.4 6-2.7v-4.3"/>'
                    '<path d="M21.5 9v5.5"/>',
+    "plugin-inspect": '<path d="M9 3v4M15 3v4"/><rect x="6" y="7" width="12" height="6" rx="1.5"/>'
+                      '<path d="M12 13v3"/>'
+                      '<circle cx="16.5" cy="18" r="2.6"/><path d="M18.4 19.9l2.1 2.1"/>',
+    "score-dial": '<path d="M3.5 16a8.5 8.5 0 0117 0"/><path d="M12 16l4-5"/>'
+                  '<circle cx="12" cy="16" r="1.2" fill="currentColor" stroke="none"/>'
+                  '<path d="M5.5 20.5h13"/><path d="M6 12.5l1 .6M18 12.5l-1 .6M12 8.5v1.2"/>',
     # ---- structure / infra
     "network": '<circle cx="12" cy="5" r="2.2"/><circle cx="5" cy="18.5" r="2.2"/>'
                '<circle cx="19" cy="18.5" r="2.2"/><path d="M12 7.2v4.3M12 11.5L6.4 16.7"/>'
@@ -296,6 +302,8 @@ ICONS: dict[str, str] = {
 
 # Skill slug -> icon key. Every skill in the catalog must appear here.
 SKILL_ICONS: dict[str, str] = {
+    "vetting-agent-extensions": "plugin-inspect",
+    "dual-axis-skill-reviewer": "score-dial",
     "gemini-frontend-design": "hero-screen",
     "teach": "mortarboard",
     "anatomy": "exploded-view",

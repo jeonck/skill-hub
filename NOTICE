@@ -104,6 +104,15 @@ skills/brutal-code-reviewer is copied from
 https://github.com/premdevai/brutal-claude-skills and is licensed under the MIT
 License, keeping a copy of the repository LICENSE.
 
+skills/vetting-agent-extensions is copied from https://github.com/trilwu/secskills
+(secskills-core/skills/vetting-agent-extensions) and is licensed under the MIT
+License, keeping a copy of the repository LICENSE.
+
+skills/dual-axis-skill-reviewer is copied from
+https://github.com/tradermonty/claude-trading-skills and is licensed under the
+MIT License, keeping a copy of the repository LICENSE. Its scripts/ is
+executable Python that runs the reviewed skill's own test suite.
+
 skills/teach is copied from https://github.com/mattpocock/skills
 (skills/productivity/teach, Copyright (c) Matt Pocock) and is licensed under the
 MIT License, keeping a copy of the repository LICENSE. Only that one skill is
