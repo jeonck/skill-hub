@@ -7,9 +7,43 @@
     "Automation Pipelines",
     "Media & Video",
     "Dev Tooling",
-    "Research"
+    "Research",
+    "Reliability & Ops"
   ],
   "skills": {
+    "ai-supports-sre": {
+      "title": "How AI Supports SRE",
+      "summary": "Use AI as an SRE force multiplier safely: triage assistance, telemetry interrogation, toil reduction, and bounded autonomy — from SRE Book 2e Ch21. Use when adopting AI ops tools or agentic incident helpers.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "ai"
+      ],
+      "origin": "mawero83",
+      "output_language": "en"
+    },
+    "alert-noise-reduction": {
+      "title": "Alert Noise Reduction",
+      "summary": "Diagnose and reduce paging noise using SRE practices: symptom vs cause, actionability, dependency fan-in, flapping, and SLO-based alerting. Use when on-call is drowning, auditing alert health, or cutting false positives.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "foundations"
+      ],
+      "origin": "mawero83",
+      "output_language": "en"
+    },
+    "alerting-on-slos": {
+      "title": "Alerting on SLOs",
+      "summary": "Turn SLOs into actionable multi-window multi-burn-rate alerts that page on significant error-budget consumption. Use when creating burn alerts, replacing threshold spam, or tuning pages-per-shift.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "foundations"
+      ],
+      "origin": "mawero83",
+      "output_language": "en"
+    },
     "algolia-docusaurus": {
       "title": "Algolia for Docusaurus",
       "summary": "Wire Algolia DocSearch into a Docusaurus v3 site on GitHub Pages — automates every config file, then walks you through the manual Algolia account steps.",
@@ -101,6 +135,17 @@
       "origin": "emilkowalski",
       "output_language": "en"
     },
+    "anomaly-detection": {
+      "title": "Anomaly Detection",
+      "summary": "Apply statistical and ML-aware anomaly approaches for SRE: baselines, seasonality, binomial error-rate intuition, and post-alert analysis. Use when tuning detectors, investigating weird metrics, or adding intelligent alerting.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "foundations"
+      ],
+      "origin": "mawero83",
+      "output_language": "en"
+    },
     "anti-ui-slop": {
       "title": "Anti UI Slop",
       "category": "Design & UI",
@@ -164,6 +209,28 @@
         "ui"
       ],
       "origin": "emilkowalski",
+      "output_language": "en"
+    },
+    "automation-tooling": {
+      "title": "Automation Tooling",
+      "summary": "Decide what to automate and how: levels of automation, incremental approach, pitfalls, and human factors from Google SRE. Use when building ops automation, Autopilot-style systems, or AI ops agents.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "delivery"
+      ],
+      "origin": "mawero83",
+      "output_language": "en"
+    },
+    "availability-math": {
+      "title": "Availability Math",
+      "summary": "Use availability math tactically: nines tables, downtime budgets, and error-budget arithmetic for planning and communication. Use when converting SLOs to allowed downtime/failure counts.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "foundations"
+      ],
+      "origin": "mawero83",
       "output_language": "en"
     },
     "awesome-design-skills": {
@@ -325,6 +392,17 @@
       "origin": "jeonck",
       "output_language": "en"
     },
+    "canarying-releases": {
+      "title": "Canarying Releases",
+      "summary": "Design and evaluate canaries: metrics, blast radius, abort criteria, and automation from the SRE Workbook. Use before risky prod changes and when building progressive delivery.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "delivery"
+      ],
+      "origin": "mawero83",
+      "output_language": "en"
+    },
     "canvas-design": {
       "title": "Canvas Design",
       "summary": "Design posters, art and static pieces as .png or .pdf using a real design philosophy rather than default template output.",
@@ -336,6 +414,28 @@
         "layout"
       ],
       "origin": "anthropic",
+      "output_language": "en"
+    },
+    "capacity-planning": {
+      "title": "Capacity Planning",
+      "summary": "Plan capacity the modern Google SRE way: demand forecasting, uncertainty, failure domains, shared-dependency cliffs, efficiency, and AI-era accelerator constraints. Use for capacity reviews, launches, seasonal peaks, and resource risk.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "resilience"
+      ],
+      "origin": "mawero83",
+      "output_language": "en"
+    },
+    "cascading-failures": {
+      "title": "Cascading Failures",
+      "summary": "Detect and break cascading failures: latency death spirals, retry storms, shared fate, and recovery strategies from Google SRE. Use during incidents with amplifying failure or design reviews for cascade risk.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "resilience"
+      ],
+      "origin": "mawero83",
       "output_language": "en"
     },
     "ccnp-ccie-writer": {
@@ -350,6 +450,17 @@
       ],
       "origin": "jeonck",
       "output_language": "ko"
+    },
+    "chaos-engineering": {
+      "title": "Chaos Engineering",
+      "summary": "Plan Dry Chaos / resilience engagements safely: intake RoE and ROI, discover evidence-backed dependencies, design falsifiable hypotheses, and produce auditable experiment plans without executing faults. Use for chaos planning, game days, blast-radius reviews, or readiness before any isolated/nonprod/prod run.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "resilience"
+      ],
+      "origin": "mawero83",
+      "output_language": "en"
     },
     "cisa-content-writer": {
       "title": "CISA Content Writer",
@@ -379,6 +490,17 @@
       "external_url": "https://github.com/SnailSploit/Claude-Red",
       "external_note": "78 skills across 23 categories; large to mirror per-skill, so linked to upstream. MIT."
     },
+    "cloud-reliability": {
+      "title": "Cloud Reliability",
+      "summary": "Apply SRE in cloud and hybrid environments: shared responsibility, managed services, multi-cloud observability, and platform trends from Google SRE 2e and sre.google/cloud. Use for cloud architecture and ops model design.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "ai"
+      ],
+      "origin": "mawero83",
+      "output_language": "en"
+    },
     "code-explainer-video": {
       "title": "Code Explainer Video",
       "summary": "Render a cinematic chaptered explainer video for any CLI or dev tool — Remotion \"Terminal Noir\": code that types itself, streaming terminal output, growing dependency graphs, continuous BGM.",
@@ -390,6 +512,17 @@
         "tutorial"
       ],
       "origin": "jeonck",
+      "output_language": "en"
+    },
+    "composing-slos": {
+      "title": "Composing SLOs",
+      "summary": "Compose multi-service reliability mathematically: serial vs parallel dependencies, hedging, and dependency budgets. Use when deriving platform or path SLOs from dependencies.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "foundations"
+      ],
+      "origin": "mawero83",
       "output_language": "en"
     },
     "compound-engineering": {
@@ -407,6 +540,17 @@
       "external_url": "https://github.com/everyinc/compound-engineering-plugin",
       "external_note": "A 35-skill plugin (MIT); large to mirror per-skill, so linked to upstream. Install via its own plugin flow or npx skills."
     },
+    "configuration-design": {
+      "title": "Configuration Design",
+      "summary": "Design safe configuration systems: validation, separation of config/code risks, rollout of config, and avoiding dangerous defaults — from the SRE Workbook. Use for config platform design and config-caused outages.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "delivery"
+      ],
+      "origin": "mawero83",
+      "output_language": "en"
+    },
     "council": {
       "title": "Council of High Intelligence",
       "summary": "Convene 18 historical-thinker subagents (Socrates, Feynman, Kahneman, Torvalds, Taleb and more, each a distinct reasoning method) to deliberate a hard decision — independent analysis, anonymized cross-examination with enforced dissent, confidence-weighted tiebreaking, a Chairman's verdict and Minority Report. Needs real subagents installed, not just the skill — see its README.",
@@ -418,6 +562,17 @@
         "subagents"
       ],
       "origin": "0xnyk",
+      "output_language": "en"
+    },
+    "crisis-management": {
+      "title": "Crisis Management",
+      "summary": "Manage organizational crises spanning reliability and security: prestaging, crisis comms, cross-functional command, and aftermath — from Building Secure & Reliable Systems. Use for wide-impact disasters and security crises.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "operations"
+      ],
+      "origin": "mawero83",
       "output_language": "en"
     },
     "cybersecurity": {
@@ -459,6 +614,28 @@
       ],
       "origin": "jeonck",
       "output_language": "ko"
+    },
+    "data-integrity": {
+      "title": "Data Integrity",
+      "summary": "Protect data integrity and recoverability: RPO/RTO/RWO, backups vs snapshots, restore testing, and 'what you read is what you wrote'. Use for data risk reviews and backup strategy.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "resilience"
+      ],
+      "origin": "mawero83",
+      "output_language": "en"
+    },
+    "data-pipelines": {
+      "title": "Data Pipelines",
+      "summary": "Design reliable data/processing pipelines: correctness, freshness, completeness, late data, and idempotency per Google SRE. Use for ETL/stream reliability and pipeline SLOs.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "resilience"
+      ],
+      "origin": "mawero83",
+      "output_language": "en"
     },
     "data-platform-architecture": {
       "title": "Data Platform Architecture",
@@ -511,6 +688,17 @@
       "origin": "nextlevelbuilder",
       "output_language": "en"
     },
+    "designing-for-resilience": {
+      "title": "Designing for Resilience",
+      "summary": "Design resilient products using Google SRE 2e principles: progressive rollout, defense in depth, failure domains, overload controls, data resilience, and emergency modes. Use for architecture reviews and reliability design decisions.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "resilience"
+      ],
+      "origin": "mawero83",
+      "output_language": "en"
+    },
     "diagram-maker": {
       "title": "Diagram Maker",
       "summary": "Draw concepts, architecture, flows and whiteboards in three output modes — clean SVG for explanatory and process diagrams, architecture SVG for software and cloud infrastructure, and Excalidraw for a file someone can keep editing.",
@@ -524,6 +712,17 @@
       "origin": "openclaw",
       "output_language": "en"
     },
+    "disaster-planning": {
+      "title": "Disaster Planning",
+      "summary": "Create pragmatic disaster plans: prestaging, DR tests, roles, and scenario playbooks from Building Secure & Reliable Systems. Use for DR programs and wide-scale outage preparedness.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "security"
+      ],
+      "origin": "mawero83",
+      "output_language": "en"
+    },
     "dispatching-parallel-agents": {
       "title": "Dispatching Parallel Agents",
       "summary": "Split 2+ tasks that share no state or ordering across parallel agents instead of running them in sequence.",
@@ -534,6 +733,17 @@
         "workflow"
       ],
       "origin": "obra",
+      "output_language": "en"
+    },
+    "distributed-consensus-reliability": {
+      "title": "Distributed Consensus Reliability",
+      "summary": "Reason about distributed consensus for reliability: when to use Paxos/Raft style systems, failure modes, and operational risks from Google SRE. Use when designing strongly consistent control planes or debugging quorum pain.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "resilience"
+      ],
+      "origin": "mawero83",
       "output_language": "en"
     },
     "docusaurus-english-site": {
@@ -562,6 +772,17 @@
       "origin": "tradermonty",
       "output_language": "en"
     },
+    "effective-troubleshooting": {
+      "title": "Effective Troubleshooting",
+      "summary": "Run structured troubleshooting: problem statement, hypothesis tree, divide-and-conquer, and evidence logging per Google SRE. Use during incidents or deep production debugging.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "operations"
+      ],
+      "origin": "mawero83",
+      "output_language": "en"
+    },
     "eli5": {
       "title": "ELI5",
       "summary": "Explain any topic, code, concept or error to a named audience — a five-year-old, a manager, a parent, a new engineer — matching vocabulary, analogies and depth to who is actually listening. Triggers on \"explain like I'm…\", \"dumb it down\", \"how do I tell my boss…\".",
@@ -575,6 +796,39 @@
       "origin": "dreambigou",
       "output_language": "en"
     },
+    "eliminating-toil": {
+      "title": "Eliminating Toil",
+      "summary": "Identify, measure, and eliminate toil using Google SRE definitions and automation strategy. Use when on-call is drowning in repetitive work, planning automation, or defending engineering time.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "foundations"
+      ],
+      "origin": "mawero83",
+      "output_language": "en"
+    },
+    "embracing-risk": {
+      "title": "Embracing Risk",
+      "summary": "Apply Google SRE risk thinking: reliability targets below 100%, cost of reliability, and risk as a product decision. Use when setting targets, debating uptime goals, or pushing back on perfectionism.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "foundations"
+      ],
+      "origin": "mawero83",
+      "output_language": "en"
+    },
+    "emergency-response": {
+      "title": "Emergency Response",
+      "summary": "Execute emergency response playbooks: what to do when paged, prioritization under stress, and safe emergency changes. Use for Sev-level events and emergency rollouts.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "operations"
+      ],
+      "origin": "mawero83",
+      "output_language": "en"
+    },
     "emil-design-eng": {
       "title": "Emil's Design Engineering",
       "summary": "Emil Kowalski's philosophy on UI polish, component design, animation decisions and the invisible details that make software feel finished.",
@@ -586,6 +840,17 @@
         "ui"
       ],
       "origin": "emilkowalski",
+      "output_language": "en"
+    },
+    "error-budget-policy": {
+      "title": "Error Budget Policy",
+      "summary": "Draft and enforce Google-style error budget policies that balance feature velocity with reliability: freezes, postmortem triggers, and planning inputs. Use when defining what happens when an SLO is missed.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "foundations"
+      ],
+      "origin": "mawero83",
       "output_language": "en"
     },
     "executing-plans": {
@@ -675,6 +940,17 @@
       ],
       "origin": "jeonck",
       "output_language": "ko"
+    },
+    "handling-overload": {
+      "title": "Handling Overload",
+      "summary": "Prevent and handle overload: load shedding, throttling, queue management, and graceful degradation per Google SRE. Use when systems melt under traffic or retries, or designing anti-overload controls.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "resilience"
+      ],
+      "origin": "mawero83",
+      "output_language": "en"
     },
     "hextra-kb-builder": {
       "title": "Hextra KB Builder",
@@ -819,6 +1095,17 @@
       "origin": "emilkowalski",
       "output_language": "en"
     },
+    "incident-management": {
+      "title": "Incident Management",
+      "summary": "Run Google-style incident management: roles (IC, comms, ops), severity, lifecycle detection→triage→investigate→mitigate→resolve→learn, and state documents. Use for live incidents and process design.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "operations"
+      ],
+      "origin": "mawero83",
+      "output_language": "en"
+    },
     "insane-search": {
       "title": "Insane Search",
       "category": "Dev Tooling",
@@ -868,6 +1155,39 @@
         "cost"
       ],
       "origin": "dzhng",
+      "output_language": "en"
+    },
+    "learning-from-incidents": {
+      "title": "Learning from Incidents",
+      "summary": "Run blameless postmortems and learning systems: action items that fix systems not people, CAST/systems thinking awareness, and follow-through. Use after incidents and when improving learning culture.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "operations"
+      ],
+      "origin": "mawero83",
+      "output_language": "en"
+    },
+    "learning-path-sre": {
+      "title": "SRE Learning Path",
+      "summary": "Guide an SRE learning path from Google canonical books through practical skills in this pack: sequenced study + practice projects. Use when onboarding, self-study, or building a curriculum.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "organization"
+      ],
+      "origin": "mawero83",
+      "output_language": "en"
+    },
+    "load-management": {
+      "title": "Load Management",
+      "summary": "Apply load balancing and load management practices from Google SRE: frontend and datacenter LB concepts, healthy traffic shaping, and Workbook load guidance. Use when designing traffic systems or fixing imbalanced load.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "resilience"
+      ],
+      "origin": "mawero83",
       "output_language": "en"
     },
     "lotusdocs-kb-builder": {
@@ -936,6 +1256,28 @@
       "origin": "jeonck",
       "output_language": "en"
     },
+    "monitoring-observability": {
+      "title": "Monitoring & Observability",
+      "summary": "Design monitoring and observability the Google SRE way: four golden signals, telemetry vs analytics, OpenTelemetry, customer-centric monitoring, and value-vs-cost of data. Use when building dashboards, instrumentation plans, or observability architecture.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "foundations"
+      ],
+      "origin": "mawero83",
+      "output_language": "en"
+    },
+    "nalsd-system-design": {
+      "title": "NALSD — Non-Abstract Large System Design",
+      "summary": "Practice Non-Abstract Large System Design (NALSD): quantitative design with back-of-envelope capacity, bottlenecks, and iterative refinement from the SRE Workbook. Use for design interviews, RFCs, and capacity-aware design.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "resilience"
+      ],
+      "origin": "mawero83",
+      "output_language": "en"
+    },
     "notebooklm": {
       "title": "NotebookLM (notebooklm-py)",
       "category": "Research",
@@ -961,6 +1303,17 @@
         "cli"
       ],
       "origin": "jeonck",
+      "output_language": "en"
+    },
+    "on-call-excellence": {
+      "title": "On-Call Excellence",
+      "summary": "Design healthy on-call: load targets, escalation, handoffs, compensation of cognitive load, and sustainable rotations per Google SRE. Use when creating schedules, fixing burnout, or reviewing on-call health.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "operations"
+      ],
+      "origin": "mawero83",
       "output_language": "en"
     },
     "open-code-review": {
@@ -989,6 +1342,39 @@
       "origin": "alibaba",
       "output_language": "en"
     },
+    "operational-overload": {
+      "title": "Operational Overload",
+      "summary": "Detect and recover from operational overload: interrupts, paging load, and embedding SRE to recover — from Google SRE. Use when a team is drowning.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "organization"
+      ],
+      "origin": "mawero83",
+      "output_language": "en"
+    },
+    "organizational-change": {
+      "title": "Organizational Change",
+      "summary": "Drive organizational change for SRE adoption: stakeholders, incremental change, and resistance handling from the SRE Workbook. Use for transformations and reliability programs.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "organization"
+      ],
+      "origin": "mawero83",
+      "output_language": "en"
+    },
+    "outage-tracking": {
+      "title": "Outage Tracking",
+      "summary": "Track outages for trends: taxonomy, budget impact, and planning inputs per Google SRE. Use for reliability reporting and quarterly planning.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "operations"
+      ],
+      "origin": "mawero83",
+      "output_language": "en"
+    },
     "output-skill": {
       "title": "Full Output Enforcement",
       "summary": "Override default truncation behavior — enforce complete code generation, ban placeholder patterns, and handle token-limit splits cleanly.",
@@ -999,6 +1385,17 @@
         "reliability"
       ],
       "origin": "jeonck",
+      "output_language": "en"
+    },
+    "pager-hygiene": {
+      "title": "Pager Hygiene",
+      "summary": "Establish pager hygiene standards: what deserves a page, runbook links, ownership, severity, and handoff quality. Use as a lightweight companion to alert-noise-reduction and on-call-excellence.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "operations"
+      ],
+      "origin": "mawero83",
       "output_language": "en"
     },
     "pick-ui-library": {
@@ -1013,6 +1410,17 @@
       "origin": "emilkowalski",
       "output_language": "en"
     },
+    "platform-engineering-sre": {
+      "title": "Platform Engineering for SRE",
+      "summary": "Apply platform engineering through an SRE lens: paved paths, guardrails, cognitive load, and shift-down — from SRE Book 2e. Use when building internal platforms and developer reliability paths.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "delivery"
+      ],
+      "origin": "mawero83",
+      "output_language": "en"
+    },
     "problem-note": {
       "title": "Problem Note Writer",
       "summary": "Write up an ICT incident, error log or troubleshooting session as a structured problem note for a Quartz v5 second brain — plus concept notes, MOC pages and a masking check before anything goes public.",
@@ -1025,6 +1433,17 @@
       ],
       "origin": "jeonck",
       "output_language": "ko"
+    },
+    "production-meetings": {
+      "title": "Production Meetings",
+      "summary": "Run effective production meetings using Google SRE agendas: SLO health, incidents, risks, and actions. Use for weekly/biweekly prod reviews.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "organization"
+      ],
+      "origin": "mawero83",
+      "output_language": "en"
     },
     "prototype": {
       "title": "Prototype Variants",
@@ -1060,6 +1479,28 @@
         "css"
       ],
       "origin": "jeonck",
+      "output_language": "en"
+    },
+    "release-engineering": {
+      "title": "Release Engineering",
+      "summary": "Apply Google release engineering: repeatable builds, hermeticity, policy as code, and separation of release roles. Use when improving CI/CD reliability and release process design.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "delivery"
+      ],
+      "origin": "mawero83",
+      "output_language": "en"
+    },
+    "reliable-launches": {
+      "title": "Reliable Launches",
+      "summary": "Run reliable product launches at scale using Google launch coordination practices: checklists, capacity, flags, and criteria. Use for big launches and production readiness style gates.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "delivery"
+      ],
+      "origin": "mawero83",
       "output_language": "en"
     },
     "requesting-code-review": {
@@ -1099,6 +1540,61 @@
       "origin": "emilkowalski",
       "output_language": "en"
     },
+    "safety-engineering-stpa-cast": {
+      "title": "Safety Engineering with STPA / CAST",
+      "summary": "Apply STAMP/STPA/CAST safety engineering for hazard analysis and richer postmortems: model control loops, unsafe control actions, process-model flaws, and feedback blind spots beyond linear root cause. Use for complex incident learning, proactive change safety, and preparing STAMP-ready evidence.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "operations"
+      ],
+      "origin": "mawero83",
+      "output_language": "en"
+    },
+    "seasonal-peak-readiness": {
+      "title": "Seasonal Peak Readiness",
+      "summary": "Prepare for holidays, seasonality, and campaign peaks: dependency scorecards, proven-vs-forecast volume, freeze/war-room discipline, staggered scale, and GO/NO-GO abort criteria. Use for Black Friday/Cyber Monday, year-end, or any correlated traffic surge readiness review.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "resilience"
+      ],
+      "origin": "mawero83",
+      "output_language": "en"
+    },
+    "security-incident-response": {
+      "title": "Security Incident Response",
+      "summary": "Respond to security crises with reliability in mind: contain, communicate, preserve evidence, eradicate, and recover — coordinated with SRE incident process. Use for suspected compromise and security+reliability incidents.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "security"
+      ],
+      "origin": "mawero83",
+      "output_language": "en"
+    },
+    "security-reliability-design": {
+      "title": "Security & Reliability Design",
+      "summary": "Design systems that are both secure and reliable using Building Secure & Reliable Systems: tradeoffs, least privilege, resilience to attack, and lifecycle integration. Use when security and reliability requirements collide.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "security"
+      ],
+      "origin": "mawero83",
+      "output_language": "en"
+    },
+    "simplicity": {
+      "title": "Simplicity",
+      "summary": "Apply Google SRE simplicity principles to design and operations: reduce essential vs accidental complexity, kill unused features, and prefer boring reliable designs. Use when reviewing architecture, killing complexity, or NALSD tradeoffs.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "foundations"
+      ],
+      "origin": "mawero83",
+      "output_language": "en"
+    },
     "skill-creator": {
       "title": "Skill Creator",
       "summary": "Create and update Claude skills — the guide for packaging specialized knowledge, workflows and tool integrations into a skill.",
@@ -1123,6 +1619,17 @@
       "origin": "anthropic",
       "output_language": "en"
     },
+    "sli-slo-design": {
+      "title": "SLI / SLO Design",
+      "summary": "Design customer-centric SLIs and SLOs from critical user journeys using Google SRE guidance: elicit CUJs, define good/total/null events, pick measurement points, set foundational targets, and draft SLO docs. Use when creating or revising SLIs/SLOs, writing SLO docs, or choosing what to measure.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "foundations"
+      ],
+      "origin": "mawero83",
+      "output_language": "en"
+    },
     "slides": {
       "title": "Strategic Slides",
       "summary": "Build HTML presentations with Chart.js, design tokens, responsive layouts and copywriting formulas chosen per slide's job.",
@@ -1145,6 +1652,105 @@
         "animation"
       ],
       "origin": "jeonck",
+      "output_language": "en"
+    },
+    "software-engineering-in-sre": {
+      "title": "Software Engineering in SRE",
+      "summary": "Balance software engineering and operations in SRE: project selection, production excellence software, and avoiding pure ticket hell — from Google SRE. Use when planning SRE roadmaps and engineering allocation.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "delivery"
+      ],
+      "origin": "mawero83",
+      "output_language": "en"
+    },
+    "sre-communication": {
+      "title": "SRE Communication",
+      "summary": "Improve SRE communication and collaboration: production meetings, stakeholder updates, and cross-team clarity from Google SRE. Use for meeting design and stakeholder management.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "organization"
+      ],
+      "origin": "mawero83",
+      "output_language": "en"
+    },
+    "sre-culture": {
+      "title": "SRE Culture",
+      "summary": "Build generative reliability culture: psychological safety, learning, Westrum typology, and DORA-aligned practices from SRE Book 2e. Use when culture blocks SRE adoption or blameless learning.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "organization"
+      ],
+      "origin": "mawero83",
+      "output_language": "en"
+    },
+    "sre-engagement-model": {
+      "title": "SRE Engagement Model",
+      "summary": "Design SRE engagement models: PRR-style gates, tiered engagement, outcomes-focused partnerships, and exit criteria — from Workbook and Book 2e. Use when taking on or offboarding services.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "organization"
+      ],
+      "origin": "mawero83",
+      "output_language": "en"
+    },
+    "sre-foundations": {
+      "title": "SRE Foundations",
+      "summary": "Teach and apply core Google SRE foundations: reliability as a feature, software engineering applied to operations, sociotechnical systems, and when SRE is the right model. Use when onboarding SREs, explaining what SRE is, framing reliability work, or starting a learning path.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "foundations"
+      ],
+      "origin": "mawero83",
+      "output_language": "en"
+    },
+    "sre-hiring-training": {
+      "title": "SRE Hiring & Training",
+      "summary": "Hire and train SREs using Google-inspired attributes, antipatterns, and career paths from SRE Book 2e and classic onboarding chapters. Use for hiring loops, ramp plans, and career frameworks.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "organization"
+      ],
+      "origin": "mawero83",
+      "output_language": "en"
+    },
+    "sre-in-diverse-environments": {
+      "title": "SRE in Diverse Environments",
+      "summary": "Adapt SRE practices for startups, solo SRE, hybrid/legacy, and constrained orgs — from SRE Book 2e Ch22. Use when classic Google-scale patterns do not fit and you need pragmatic reliability.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "ai"
+      ],
+      "origin": "mawero83",
+      "output_language": "en"
+    },
+    "sre-org-structures": {
+      "title": "SRE Org Structures",
+      "summary": "Choose SRE organizational structures: centralized, embedded, hybrid, and maturity models from SRE Book 2e. Use when designing or reorging SRE.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "organization"
+      ],
+      "origin": "mawero83",
+      "output_language": "en"
+    },
+    "sre-supports-ai": {
+      "title": "How SRE Supports AI",
+      "summary": "Operate AI/ML systems reliably: AI SLOs, accelerator capacity, model qualification, observability of nondeterministic systems, and safety — from SRE Book 2e Ch20. Use when productionizing models/agents/GPU fleets.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "ai"
+      ],
+      "origin": "mawero83",
       "output_language": "en"
     },
     "stitch-skill": {
@@ -1246,6 +1852,17 @@
       "origin": "obra",
       "output_language": "en"
     },
+    "testing-for-reliability": {
+      "title": "Testing for Reliability",
+      "summary": "Build a reliability testing strategy: unit→integration→canary→fault injection→DR, plus emergent agentic testing themes from SRE Book 2e. Use when improving test strategy for production confidence.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "delivery"
+      ],
+      "origin": "mawero83",
+      "output_language": "en"
+    },
     "theme-factory": {
       "title": "Theme Factory",
       "summary": "Style any artifact — slides, docs, reports, landing pages — with one of 10 preset color/font themes, or generate a new theme on the fly.",
@@ -1342,6 +1959,17 @@
         "dispatch"
       ],
       "origin": "obra",
+      "output_language": "en"
+    },
+    "value-of-reliability": {
+      "title": "Value of Reliability",
+      "summary": "Quantify and communicate the business value of reliability and the cost of unreliability for customers, finance, and engineering velocity. Use when pitching SRE investment, justifying error budgets, or writing exec briefs.",
+      "category": "Reliability & Ops",
+      "tags": [
+        "sre",
+        "foundations"
+      ],
+      "origin": "mawero83",
       "output_language": "en"
     },
     "verification-before-completion": {

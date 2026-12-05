@@ -215,6 +215,74 @@ kit/react/*.tsx) and makes no network calls; `node examples/dial-indicator/
 build.mjs` was run end-to-end from the vendored copy and produced a correct
 standalone SVG page.
 
+The following 57 directories under skills/ are copied from
+https://github.com/mawero83/google-sre-skills (Copyright (c) 2026
+google-sre-skills contributors) at commit 9a45c24, and are likewise licensed
+under the MIT License, each keeping a copy of that repository's LICENSE. Each
+is a SKILL.md + reference.md pair, originally under that repo's .cursor/skills/
+(a Cursor-specific path; the content itself is agent-neutral). That project's
+own README states it is "Not affiliated with Google" and that its guidance is
+original, citing public chapters at sre.google rather than reproducing book
+text:
+
+  skills/ai-supports-sre
+  skills/alert-noise-reduction
+  skills/alerting-on-slos
+  skills/anomaly-detection
+  skills/automation-tooling
+  skills/availability-math
+  skills/canarying-releases
+  skills/capacity-planning
+  skills/cascading-failures
+  skills/chaos-engineering
+  skills/cloud-reliability
+  skills/composing-slos
+  skills/configuration-design
+  skills/crisis-management
+  skills/data-integrity
+  skills/data-pipelines
+  skills/designing-for-resilience
+  skills/disaster-planning
+  skills/distributed-consensus-reliability
+  skills/effective-troubleshooting
+  skills/eliminating-toil
+  skills/embracing-risk
+  skills/emergency-response
+  skills/error-budget-policy
+  skills/handling-overload
+  skills/incident-management
+  skills/learning-from-incidents
+  skills/learning-path-sre
+  skills/load-management
+  skills/monitoring-observability
+  skills/nalsd-system-design
+  skills/on-call-excellence
+  skills/operational-overload
+  skills/organizational-change
+  skills/outage-tracking
+  skills/pager-hygiene
+  skills/platform-engineering-sre
+  skills/production-meetings
+  skills/release-engineering
+  skills/reliable-launches
+  skills/safety-engineering-stpa-cast
+  skills/seasonal-peak-readiness
+  skills/security-incident-response
+  skills/security-reliability-design
+  skills/simplicity
+  skills/sli-slo-design
+  skills/software-engineering-in-sre
+  skills/sre-communication
+  skills/sre-culture
+  skills/sre-engagement-model
+  skills/sre-foundations
+  skills/sre-hiring-training
+  skills/sre-in-diverse-environments
+  skills/sre-org-structures
+  skills/sre-supports-ai
+  skills/testing-for-reliability
+  skills/value-of-reliability
+
 skills/archify is copied from https://github.com/tt-a1i/archify
 (Copyright (c) 2026 tt-a1i) and is likewise licensed under the MIT License,
 keeping its original LICENSE file.
