@@ -865,6 +865,20 @@
       "origin": "obra",
       "output_language": "en"
     },
+    "extract-taste": {
+      "title": "Extract Taste",
+      "summary": "Turn any visual reference — a website, image, video, app, PDF or object — into a live, editable canvas of its taste in real code: palette, fonts, type scale, its signature moment, and 6-14 elements rebuilt at real size, measured by driving a local headless Chrome, then checked against a placeholder/completeness gate before you build from it.",
+      "category": "Design & UI",
+      "tags": [
+        "design",
+        "taste",
+        "canvas",
+        "measurement",
+        "css"
+      ],
+      "origin": "ibelick",
+      "output_language": "en"
+    },
     "find-animation-opportunities": {
       "title": "Find Animation Opportunities",
       "summary": "Search a codebase or UI for the places that don't animate but should, and reject everything that shouldn't. Read-only — it proposes motion with exact values rather than implementing it.",

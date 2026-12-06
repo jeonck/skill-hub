@@ -154,6 +154,8 @@ ICONS: dict[str, str] = {
     "sre-gauge-43": '<path d="M19.25 13.12 L18.30 11.57 L17.03 10.28 L15.51 9.31 L13.80 8.71 L12.00 8.50 L10.20 8.71 L8.49 9.31 L6.97 10.28 L5.70 11.57 L4.75 13.12"/><path d="M19.3 13.1L18.0 13.7"/><path d="M16.3 9.8L15.5 10.9"/><path d="M12.0 8.5L12.0 9.9"/><path d="M7.7 9.8L8.5 10.9"/><path d="M4.7 13.1L6.0 13.7"/><path d="M12.0 16.5L7.0 12.8"/><circle cx="12.0" cy="16.5" r="1.3" fill="currentColor" stroke="none"/>',
     "sre-gauge-44": '<path d="M19.25 13.12 L18.30 11.57 L17.03 10.28 L15.51 9.31 L13.80 8.71 L12.00 8.50 L10.20 8.71 L8.49 9.31 L6.97 10.28 L5.70 11.57 L4.75 13.12"/><path d="M19.3 13.1L18.0 13.7"/><path d="M16.3 9.8L15.5 10.9"/><path d="M12.0 8.5L12.0 9.9"/><path d="M7.7 9.8L8.5 10.9"/><path d="M4.7 13.1L6.0 13.7"/><path d="M12.0 16.5L6.8 13.1"/><circle cx="12.0" cy="16.5" r="1.3" fill="currentColor" stroke="none"/>',
     "sre-gauge-45": '<path d="M19.25 13.12 L18.30 11.57 L17.03 10.28 L15.51 9.31 L13.80 8.71 L12.00 8.50 L10.20 8.71 L8.49 9.31 L6.97 10.28 L5.70 11.57 L4.75 13.12"/><path d="M19.3 13.1L18.0 13.7"/><path d="M16.3 9.8L15.5 10.9"/><path d="M12.0 8.5L12.0 9.9"/><path d="M7.7 9.8L8.5 10.9"/><path d="M4.7 13.1L6.0 13.7"/><path d="M12.0 16.5L6.7 13.3"/><circle cx="12.0" cy="16.5" r="1.3" fill="currentColor" stroke="none"/>',
+    "eyedropper": '<path d="M14.5 3.5l6 6-2.6 2.6-6-6z"/><path d="M15.8 8.2L6 18v3h3L18.8 11"/>'
+                  '<circle cx="7.3" cy="19.3" r=".9" fill="currentColor" stroke="none"/>',
     # ---- review / browser control
     "review-comment": '<path d="M4 5.5h10M4 9.5h7M4 13.5h5"/>'
                       '<path d="M13.5 20.5l-3.2 1 1-3.2 6.1-6.1a1.6 1.6 0 012.2 2.2l-6.1 6.1z"/>',
@@ -360,6 +362,7 @@ ICONS: dict[str, str] = {
 
 # Skill slug -> icon key. Every skill in the catalog must appear here.
 SKILL_ICONS: dict[str, str] = {
+    "extract-taste": "eyedropper",
     "ai-supports-sre": "sre-chip-left",
     "alert-noise-reduction": "sre-gauge-01",
     "alerting-on-slos": "sre-gauge-02",

@@ -283,6 +283,19 @@ text:
   skills/testing-for-reliability
   skills/value-of-reliability
 
+skills/extract-taste is copied from https://github.com/ibelick/skills
+(Copyright (c) 2026 Julien Thibeaut) at commit aa3806d and is likewise
+licensed under the MIT License, keeping a copy of that repository's LICENSE.
+Only skills/extract-taste/ (SKILL.md, measure.mjs, canvas/) is mirrored; the
+rest of that repo's skills (create-canvas, component-canvas, improve-ui, and
+others) are not. Its SKILL.md mentions a sibling create-canvas skill by name
+for UX-convention reference only -- confirmed before vendoring that neither
+measure.mjs nor canvas/canvas.js imports anything from it, and that the whole
+repo ships zero third-party npm dependencies (Node builtins and a locally
+spawned Chrome/Chromium only). Its own `check` subcommand was run against the
+vendored copy's example canvas and correctly flagged every unfilled template
+placeholder, confirming the pipeline runs as shipped.
+
 skills/archify is copied from https://github.com/tt-a1i/archify
 (Copyright (c) 2026 tt-a1i) and is likewise licensed under the MIT License,
 keeping its original LICENSE file.

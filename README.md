@@ -45,7 +45,7 @@ cp -r skill-hub/skills/* ~/.claude/skills/
 
 <!-- icons:start -->
 
-170 skills, one glyph each. Click any name for its install command.
+171 skills, one glyph each. Click any name for its install command.
 
 ### Automation Pipelines
 
@@ -95,6 +95,7 @@ cp -r skill-hub/skills/* ~/.claude/skills/
 | <img src="assets/icons/design-system.svg" width="22" alt=""> | [**Design System Tokens**](https://skill.metacog.co.kr/s/design-system/)<br>`design-system` | Three-layer token architecture (primitive → semantic → component), CSS variables, spacing and type scales, and component specs. |
 | <img src="assets/icons/taste-skill.svg" width="22" alt=""> | [**Design Taste Frontend**](https://skill.metacog.co.kr/s/taste-skill/)<br>`taste-skill` | Anti-slop frontend for landing pages, portfolios and redesigns — read the brief, infer the right direction, and ship interfaces that don't look templated. |
 | <img src="assets/icons/emil-design-eng.svg" width="22" alt=""> | [**Emil's Design Engineering**](https://skill.metacog.co.kr/s/emil-design-eng/)<br>`emil-design-eng` | Emil Kowalski's philosophy on UI polish, component design, animation decisions and the invisible details that make software feel finished. |
+| <img src="assets/icons/extract-taste.svg" width="22" alt=""> | [**Extract Taste**](https://skill.metacog.co.kr/s/extract-taste/)<br>`extract-taste` | Turn any visual reference — a website, image, video, app, PDF or object — into a live, editable canvas of its taste in real code: palette, fonts, type scale, its signature moment, and 6-14 elements rebuilt at real size, measured by driving a local headless Chrome, then checked against a placeholder/completeness gate before you build from it. |
 | <img src="assets/icons/find-animation-opportunities.svg" width="22" alt=""> | [**Find Animation Opportunities**](https://skill.metacog.co.kr/s/find-animation-opportunities/)<br>`find-animation-opportunities` | Search a codebase or UI for the places that don't animate but should, and reject everything that shouldn't. Read-only — it proposes motion with exact values rather than implementing it. |
 | <img src="assets/icons/gemini-frontend-design.svg" width="22" alt=""> | [**Gemini Frontend Design**](https://skill.metacog.co.kr/s/gemini-frontend-design/)<br>`gemini-frontend-design` | Google Gemini's own frontend design checklist — commit to a tailored visual direction instead of the default beige/dark-neon reflex, match the opening screen to the format (skip the hero on docs/dashboards, abandon the 50/50 hero template when one is earned), 3-font-size typography discipline, and a pre-delivery checklist that screenshots desktop + mobile before calling it done. |
 | <img src="assets/icons/soft-skill.svg" width="22" alt=""> | [**High-End Visual Design**](https://skill.metacog.co.kr/s/soft-skill/)<br>`soft-skill` | Design like a high-end agency — the exact fonts, spacing, shadows, card structures and animations that make a site feel expensive, with the cheap-looking defaults blocked. |
