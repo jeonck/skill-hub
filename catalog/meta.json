@@ -1656,6 +1656,19 @@
       "origin": "nextlevelbuilder",
       "output_language": "en"
     },
+    "socratic-tutor": {
+      "title": "Socratic Tutor",
+      "summary": "Jane Street's live tutoring loop: diagnose the user's starting level on 4-10 subskills, then drive mastery entirely through questions — never the answer, even when they're wrong, just a narrower question that exposes the contradiction. Tracks a 0-5 skill map with spaced review, grades strictly (no flattery, levels earned on 2+ independent checks), and ends with a mixed final assessment.",
+      "category": "Research",
+      "tags": [
+        "tutoring",
+        "socratic-method",
+        "learning",
+        "quiz"
+      ],
+      "origin": "janestreet",
+      "output_language": "en"
+    },
     "soft-skill": {
       "title": "High-End Visual Design",
       "summary": "Design like a high-end agency — the exact fonts, spacing, shadows, card structures and animations that make a site feel expensive, with the cheap-looking defaults blocked.",

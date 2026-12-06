@@ -296,6 +296,12 @@ spawned Chrome/Chromium only). Its own `check` subcommand was run against the
 vendored copy's example canvas and correctly flagged every unfilled template
 placeholder, confirming the pipeline runs as shipped.
 
+skills/socratic-tutor is copied from
+https://github.com/janestreet/agent_skills (Copyright (c) 2026 Jane Street
+Group, LLC) at commit 45a7e47 and is likewise licensed under the MIT License,
+keeping a copy of that repository's LICENSE.md. A single self-contained
+SKILL.md -- the whole of that repo's purpose at this commit.
+
 skills/archify is copied from https://github.com/tt-a1i/archify
 (Copyright (c) 2026 tt-a1i) and is likewise licensed under the MIT License,
 keeping its original LICENSE file.
