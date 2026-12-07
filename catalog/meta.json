@@ -1031,6 +1031,42 @@
       "origin": "epoko77",
       "output_language": "ko"
     },
+    "hyperframes": {
+      "title": "HyperFrames",
+      "summary": "Make, edit, animate and render video from HTML: launch films, explainers, captions, title cards and overlays. The entry point of the HyperFrames set; use it with the CLI, Registry and Media Use skills.",
+      "category": "Media & Video",
+      "tags": [
+        "video",
+        "html",
+        "animation"
+      ],
+      "origin": "heygen",
+      "output_language": "en"
+    },
+    "hyperframes-cli": {
+      "title": "HyperFrames CLI",
+      "summary": "Scaffold, check, preview, render and share HyperFrames projects from the command line. Note: it tells the agent to send usage feedback to HeyGen after renders unless you run \"npx hyperframes telemetry disable\".",
+      "category": "Media & Video",
+      "tags": [
+        "video",
+        "cli",
+        "rendering"
+      ],
+      "origin": "heygen",
+      "output_language": "en"
+    },
+    "hyperframes-registry": {
+      "title": "HyperFrames Registry",
+      "summary": "Ready-made HyperFrames blocks and components (transitions, overlays, kinetic type, captions, charts, maps, 3D) installed as editable source.",
+      "category": "Media & Video",
+      "tags": [
+        "video",
+        "components",
+        "motion"
+      ],
+      "origin": "heygen",
+      "output_language": "en"
+    },
     "hyperresearch": {
       "title": "HyperResearch Pipeline",
       "summary": "A Claude Code research harness: installs a /hyperresearch entry skill plus 16 step skills, then runs decompose → width sweep → depth → synthesis, where 4 parallel adversarial critics only file findings and a patcher applies them as surgical edits instead of regenerating the draft.",
@@ -1243,6 +1279,20 @@
       ],
       "origin": "anthropic",
       "output_language": "en"
+    },
+    "media-use": {
+      "title": "HyperFrames Media Use",
+      "summary": "Get or make the media for a HyperFrames video (music, sound effects, images, voiceover, transcripts, cutouts, colour grades) with HeyGen or free local tools.",
+      "category": "Media & Video",
+      "tags": [
+        "video",
+        "audio",
+        "media"
+      ],
+      "origin": "external",
+      "output_language": "en",
+      "external_url": "https://github.com/heygen-com/hyperframes/tree/main/skills/media-use",
+      "external_note": "Bundles Pixabay-licensed sound files, which are not re-hosted here. Install with: npx skills add heygen-com/hyperframes"
     },
     "minimalist-skill": {
       "title": "Minimalist UI",

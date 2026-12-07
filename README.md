@@ -45,7 +45,7 @@ cp -r skill-hub/skills/* ~/.claude/skills/
 
 <!-- icons:start -->
 
-172 skills, one glyph each. Click any name for its install command.
+176 skills, one glyph each. Click any name for its install command.
 
 ### Automation Pipelines
 
@@ -166,6 +166,10 @@ cp -r skill-hub/skills/* ~/.claude/skills/
 | | Skill | What it does |
 | :-: | --- | --- |
 | <img src="assets/icons/code-explainer-video.svg" width="22" alt=""> | [**Code Explainer Video**](https://skill.metacog.co.kr/s/code-explainer-video/)<br>`code-explainer-video` | Render a cinematic chaptered explainer video for any CLI or dev tool — Remotion "Terminal Noir": code that types itself, streaming terminal output, growing dependency graphs, continuous BGM. |
+| <img src="assets/icons/hyperframes.svg" width="22" alt=""> | [**HyperFrames**](https://skill.metacog.co.kr/s/hyperframes/)<br>`hyperframes` | Make, edit, animate and render video from HTML: launch films, explainers, captions, title cards and overlays. The entry point of the HyperFrames set; use it with the CLI, Registry and Media Use skills. |
+| <img src="assets/icons/hyperframes-cli.svg" width="22" alt=""> | [**HyperFrames CLI**](https://skill.metacog.co.kr/s/hyperframes-cli/)<br>`hyperframes-cli` | Scaffold, check, preview, render and share HyperFrames projects from the command line. Note: it tells the agent to send usage feedback to HeyGen after renders unless you run "npx hyperframes telemetry disable". |
+| <img src="assets/icons/media-use.svg" width="22" alt=""> | [**HyperFrames Media Use**](https://github.com/heygen-com/hyperframes/tree/main/skills/media-use)<br>`media-use` — link only, not mirrored | Get or make the media for a HyperFrames video (music, sound effects, images, voiceover, transcripts, cutouts, colour grades) with HeyGen or free local tools. |
+| <img src="assets/icons/hyperframes-registry.svg" width="22" alt=""> | [**HyperFrames Registry**](https://skill.metacog.co.kr/s/hyperframes-registry/)<br>`hyperframes-registry` | Ready-made HyperFrames blocks and components (transitions, overlays, kinetic type, captions, charts, maps, 3D) installed as editable source. |
 | <img src="assets/icons/moneyprinter-turbo.svg" width="22" alt=""> | [**MoneyPrinter Turbo**](https://skill.metacog.co.kr/s/moneyprinter-turbo/)<br>`moneyprinter-turbo` | Drive MoneyPrinterTurbo headlessly — turn a topic into a finished short with an LLM script, stock footage, TTS voiceover and burnt-in subtitles, through its CLI and batch manifest instead of the Streamlit WebUI. |
 | <img src="assets/icons/omnivoice.svg" width="22" alt=""> | [**OmniVoice TTS**](https://skill.metacog.co.kr/s/omnivoice/)<br>`omnivoice` | Synthesise speech in 600+ languages with OmniVoice — clone a voice from a reference clip, design one from a written description, or let the model pick — driven through its CLI, JSONL batch runner or Python API. |
 | <img src="assets/icons/sync-shopshorts-higgs.svg" width="22" alt=""> | [**Shopping Shorts Workflow**](https://skill.metacog.co.kr/s/sync-shopshorts-higgs/)<br>`sync-shopshorts-higgs` | Turn a product URL into a Korean-market shopping short — crawl the product, profile the target persona, recommend script × preset, approve the scene map, then generate via Higgsfield. |

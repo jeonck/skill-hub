@@ -24,6 +24,11 @@ LICENSE.txt:
   skills/theme-factory
   skills/webapp-testing
 
+skills/hyperframes, skills/hyperframes-cli and skills/hyperframes-registry are
+copied from https://github.com/heygen-com/hyperframes and are licensed under the
+Apache License 2.0 (see the LICENSE file in each folder). Bundled fonts are
+under the SIL Open Font License; their OFL texts sit next to them.
+
 skills/video-shotcraft is copied from
 https://github.com/Vincentwei1021/video-shotcraft and is likewise licensed
 under the Apache License, Version 2.0, keeping its original LICENSE file. It

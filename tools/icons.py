@@ -335,6 +335,10 @@ ICONS: dict[str, str] = {
     "score-dial": '<path d="M3.5 16a8.5 8.5 0 0117 0"/><path d="M12 16l4-5"/>'
                   '<circle cx="12" cy="16" r="1.2" fill="currentColor" stroke="none"/>'
                   '<path d="M5.5 20.5h13"/><path d="M6 12.5l1 .6M18 12.5l-1 .6M12 8.5v1.2"/>',
+    "hf-frames": '<rect x="3" y="7" width="14" height="13" rx="2"/><path d="M7 7V4h14v13h-4M8.5 11l4 2.5-4 2.5z"/>',
+    "hf-terminal": '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4M3 7.5h18"/>',
+    "hf-blocks": '<rect x="3" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/><path d="M17 4v6M14 7h6"/>',
+    "hf-media": '<path d="M9 17V5l11-2v12"/><circle cx="6" cy="17" r="3"/><circle cx="17" cy="15" r="3"/><path d="M9 9l11-2"/>',
     # ---- structure / infra
     "network": '<circle cx="12" cy="5" r="2.2"/><circle cx="5" cy="18.5" r="2.2"/>'
                '<circle cx="19" cy="18.5" r="2.2"/><path d="M12 7.2v4.3M12 11.5L6.4 16.7"/>'
@@ -366,6 +370,10 @@ ICONS: dict[str, str] = {
 
 # Skill slug -> icon key. Every skill in the catalog must appear here.
 SKILL_ICONS: dict[str, str] = {
+    "hyperframes": "hf-frames",
+    "hyperframes-cli": "hf-terminal",
+    "hyperframes-registry": "hf-blocks",
+    "media-use": "hf-media",
     "socratic-tutor": "socratic-q",
     "extract-taste": "eyedropper",
     "ai-supports-sre": "sre-chip-left",

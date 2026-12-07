@@ -672,6 +672,7 @@ ORIGINS = {
     "mattpocock": ("Matt Pocock", "https://github.com/mattpocock/skills", "MIT"),
     "trilwu": ("secskills", "https://github.com/trilwu/secskills", "MIT"),
     "tradermonty": ("tradermonty", "https://github.com/tradermonty/claude-trading-skills", "MIT"),
+    "heygen": ("HeyGen HyperFrames", "https://github.com/heygen-com/hyperframes", "Apache-2.0"),
     "teng-lin": ("teng-lin", "https://github.com/teng-lin/notebooklm-py", "MIT"),
     "img2threejs": ("img2threejs", "https://github.com/img2threejs/img2threejs", "Apache-2.0"),
     "pbakaus": ("Impeccable", "https://github.com/pbakaus/impeccable", "Apache-2.0"),
