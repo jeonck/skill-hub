@@ -29,6 +29,16 @@ copied from https://github.com/heygen-com/hyperframes and are licensed under the
 Apache License 2.0 (see the LICENSE file in each folder). Bundled fonts are
 under the SIL Open Font License; their OFL texts sit next to them.
 
+skills/graphify is the Claude Code skill shipped in graphifyy 0.9.128, from
+https://github.com/Graphify-Labs/graphify, licensed under the Apache License 2.0
+(LICENSE, NOTICE and LICENSE-MIT are in the folder).
+
+skills/cli-setup, skills/cli-serve, skills/cli-providers, skills/omni-auth and
+skills/omni-inference are copied from https://github.com/cheaper-inference/OmniRoute
+under the MIT License (see the LICENSE file in each folder). Modified here: the
+descriptions of cli-setup, cli-providers and omni-inference start with
+"OmniRoute gateway only." so that they do not trigger on unrelated requests.
+
 skills/video-shotcraft is copied from
 https://github.com/Vincentwei1021/video-shotcraft and is likewise licensed
 under the Apache License, Version 2.0, keeping its original LICENSE file. It

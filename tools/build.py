@@ -673,6 +673,8 @@ ORIGINS = {
     "trilwu": ("secskills", "https://github.com/trilwu/secskills", "MIT"),
     "tradermonty": ("tradermonty", "https://github.com/tradermonty/claude-trading-skills", "MIT"),
     "heygen": ("HeyGen HyperFrames", "https://github.com/heygen-com/hyperframes", "Apache-2.0"),
+    "graphify": ("Graphify Labs", "https://github.com/Graphify-Labs/graphify", "Apache-2.0"),
+    "omniroute": ("OmniRoute", "https://github.com/cheaper-inference/OmniRoute", "MIT"),
     "teng-lin": ("teng-lin", "https://github.com/teng-lin/notebooklm-py", "MIT"),
     "img2threejs": ("img2threejs", "https://github.com/img2threejs/img2threejs", "Apache-2.0"),
     "pbakaus": ("Impeccable", "https://github.com/pbakaus/impeccable", "Apache-2.0"),

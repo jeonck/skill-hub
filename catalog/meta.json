@@ -490,6 +490,42 @@
       "external_url": "https://github.com/SnailSploit/Claude-Red",
       "external_note": "78 skills across 23 categories; large to mirror per-skill, so linked to upstream. MIT."
     },
+    "cli-providers": {
+      "title": "OmniRoute: Providers",
+      "summary": "Add, test, rotate and monitor OmniRoute model provider connections from the CLI. Needs a running OmniRoute server (npm install -g omniroute).",
+      "category": "Dev Tooling",
+      "tags": [
+        "omniroute",
+        "llm-gateway",
+        "providers"
+      ],
+      "origin": "omniroute",
+      "output_language": "en"
+    },
+    "cli-serve": {
+      "title": "OmniRoute: Serve",
+      "summary": "Start, stop and restart the OmniRoute server: daemon mode, ports, auto-recovery and the dashboard. Needs a running OmniRoute server (npm install -g omniroute).",
+      "category": "Dev Tooling",
+      "tags": [
+        "omniroute",
+        "llm-gateway",
+        "server"
+      ],
+      "origin": "omniroute",
+      "output_language": "en"
+    },
+    "cli-setup": {
+      "title": "OmniRoute: CLI Setup",
+      "summary": "Run first-time setup for the OmniRoute AI gateway and manage its CLI settings, environment variables, updates and autostart. Needs a running OmniRoute server (npm install -g omniroute).",
+      "category": "Dev Tooling",
+      "tags": [
+        "omniroute",
+        "llm-gateway",
+        "cli"
+      ],
+      "origin": "omniroute",
+      "output_language": "en"
+    },
     "cloud-reliability": {
       "title": "Cloud Reliability",
       "summary": "Apply SRE in cloud and hybrid environments: shared responsibility, managed services, multi-cloud observability, and platform trends from Google SRE 2e and sre.google/cloud. Use for cloud architecture and ops model design.",
@@ -955,6 +991,18 @@
       "origin": "jeonck",
       "output_language": "ko"
     },
+    "graphify": {
+      "title": "Graphify",
+      "summary": "Turn a codebase, docs and media into a queryable knowledge graph with /graphify. Needs the graphifyy CLI (uv tool install graphifyy), which the skill installs if it is missing.",
+      "category": "Dev Tooling",
+      "tags": [
+        "knowledge-graph",
+        "codebase",
+        "analysis"
+      ],
+      "origin": "graphify",
+      "output_language": "en"
+    },
     "handling-overload": {
       "title": "Handling Overload",
       "summary": "Prevent and handle overload: load shedding, throttling, queue management, and graceful degradation per Google SRE. Use when systems melt under traffic or retries, or designing anti-overload controls.",
@@ -1353,6 +1401,30 @@
         "api"
       ],
       "origin": "teng-lin",
+      "output_language": "en"
+    },
+    "omni-auth": {
+      "title": "OmniRoute: Authentication",
+      "summary": "Authenticate against the OmniRoute API with keys and session tokens, and configure login requirements. Needs a running OmniRoute server (npm install -g omniroute).",
+      "category": "Dev Tooling",
+      "tags": [
+        "omniroute",
+        "llm-gateway",
+        "auth"
+      ],
+      "origin": "omniroute",
+      "output_language": "en"
+    },
+    "omni-inference": {
+      "title": "OmniRoute: Inference API",
+      "summary": "Call OmniRoute's OpenAI-compatible endpoints: chat, embeddings, images, audio, rerank and Responses. Prompts are forwarded to the model providers you connect. Needs a running OmniRoute server (npm install -g omniroute).",
+      "category": "Dev Tooling",
+      "tags": [
+        "omniroute",
+        "llm-gateway",
+        "api"
+      ],
+      "origin": "omniroute",
       "output_language": "en"
     },
     "omnivoice": {
