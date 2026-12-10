@@ -317,6 +317,30 @@ Group, LLC) at commit 45a7e47 and is likewise licensed under the MIT License,
 keeping a copy of that repository's LICENSE.md. A single self-contained
 SKILL.md -- the whole of that repo's purpose at this commit.
 
+The following 10 directories under skills/ are copied from
+https://github.com/needsbuilder/master-souls (Copyright (c) 2026
+needsbuilder (master-souls contributors)) at commit cb9b4d9, and are
+likewise licensed under the MIT License, each keeping a copy of that
+repository's LICENSE. Each named-expert style is explicitly marked
+"(Unofficial)" in its own SKILL.md and is not affiliated with, endorsed by,
+or reproducing proprietary assets from the named person, estate or company;
+each skill's assets/reference-sheet.png is the author's own original
+style-guide infographic, not a screenshot of real third-party work. Only
+skills/<name>/ (SKILL.md, references/, scripts/, assets/) is mirrored per
+skill; the repo's showcase/ benchmarks, site/, docs/ and its own
+scaffolding/validation tooling at the repo root are not:
+
+  skills/amazon-6pager
+  skills/april-dunford-positioning
+  skills/david-ogilvy-copy
+  skills/dieter-rams-ui
+  skills/edward-tufte-charts
+  skills/mckinsey-deck
+  skills/mrbeast-retention-script
+  skills/paul-graham-essay
+  skills/pixar-story-spine
+  skills/steve-jobs-keynote
+
 skills/archify is copied from https://github.com/tt-a1i/archify
 (Copyright (c) 2026 tt-a1i) and is likewise licensed under the MIT License,
 keeping its original LICENSE file.

@@ -160,6 +160,17 @@ ICONS: dict[str, str] = {
                  '3.5 12.5c0-3.9 3.8-7 8.5-7s8.5 3.1 8.5 7z"/>'
                  '<path d="M9.8 10.2a2.3 2.3 0 114 1.6c-.7.7-1.6.9-1.6 2.1"/>'
                  '<circle cx="12" cy="16.3" r=".85" fill="currentColor" stroke="none"/>',
+    # ---- master-souls named-expert style skills
+    "doc-dense": '<path d="M6 3.5h8.5L19 8v12.5H6z"/><path d="M14.5 3.5V8H19"/><path d="M8.3 11h7.4M8.3 13.3h7.4M8.3 15.6h7.4M8.3 17.9h4.5"/>',
+    "positioning-star": '<path d="M12 3.2l2.5 5.3 5.8.6-4.3 4 1.2 5.7L12 15.9l-5.2 2.9 1.2-5.7-4.3-4 5.8-.6z"/><circle cx="12" cy="12" r="1.3" fill="currentColor" stroke="none"/>',
+    "ad-headline": '<rect x="3" y="4.5" width="18" height="15" rx="1.5"/><path d="M6.5 9h11M6.5 12.3h7"/><path d="M6.5 15.6h4"/>',
+    "rams-dot": '<rect x="3.5" y="3.5" width="17" height="17" rx="1"/><circle cx="12" cy="12" r="2.6" fill="currentColor" stroke="none"/>',
+    "sparkline": '<path d="M3.5 15.5l4-2.5 3 4 4-9 3 5.5 3-2"/><circle cx="20.5" cy="11.5" r="1" fill="currentColor" stroke="none"/>',
+    "waterfall-bars": '<path d="M3.5 20.5h17"/><rect x="4.5" y="14" width="3" height="6.5"/><rect x="9" y="9.5" width="3" height="4.5"/><rect x="13.5" y="6.5" width="3" height="3"/><rect x="18" y="11.5" width="3" height="9"/>',
+    "retention-curve": '<path d="M3.5 6.5c3 0 4.5 1 6 3s2.5 7 5 7 4-3.5 6-3.5"/><path d="M9.5 9.5l3.5 2-1 3.8z" fill="currentColor" stroke="none"/>',
+    "essay-lines": '<path d="M5 4.5h14v15H5z"/><path d="M8 9h8M8 12h8M8 15h5"/>',
+    "story-arc": '<path d="M3.5 17c3-7 6-11.5 8.5-11.5S17 10 20.5 17"/><circle cx="12" cy="5.5" r="1.3" fill="currentColor" stroke="none"/><circle cx="3.5" cy="17" r="1.1" fill="currentColor" stroke="none"/><circle cx="20.5" cy="17" r="1.1" fill="currentColor" stroke="none"/>',
+    "keynote-stage": '<rect x="2.5" y="5" width="19" height="13" rx="1.5"/><path d="M12 7.5a5 5 0 014.3 7.6"/><circle cx="12" cy="7.5" r="1" fill="currentColor" stroke="none"/><path d="M7 17.5h10"/>',
     # ---- review / browser control
     "review-comment": '<path d="M4 5.5h10M4 9.5h7M4 13.5h5"/>'
                       '<path d="M13.5 20.5l-3.2 1 1-3.2 6.1-6.1a1.6 1.6 0 012.2 2.2l-6.1 6.1z"/>',
@@ -376,6 +387,16 @@ ICONS: dict[str, str] = {
 
 # Skill slug -> icon key. Every skill in the catalog must appear here.
 SKILL_ICONS: dict[str, str] = {
+    "amazon-6pager": "doc-dense",
+    "april-dunford-positioning": "positioning-star",
+    "david-ogilvy-copy": "ad-headline",
+    "dieter-rams-ui": "rams-dot",
+    "edward-tufte-charts": "sparkline",
+    "mckinsey-deck": "waterfall-bars",
+    "mrbeast-retention-script": "retention-curve",
+    "paul-graham-essay": "essay-lines",
+    "pixar-story-spine": "story-arc",
+    "steve-jobs-keynote": "keynote-stage",
     "graphify": "gf-graph",
     "cli-setup": "or-sliders",
     "cli-serve": "or-server",

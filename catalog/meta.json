@@ -69,6 +69,19 @@
       "origin": "anthropic",
       "output_language": "en"
     },
+    "amazon-6pager": {
+      "title": "Amazon 6-Pager",
+      "summary": "Write high-precision Amazon-style Working Backwards 6-page narrative decision memos, PR/FAQs, and print-ready monochrome reading documents. Use for a 6-pager, PR/FAQ, executive decision memo, product proposal narrative, or converting a bullet-heavy deck into prose.",
+      "category": "Content & Writing",
+      "tags": [
+        "6-pager",
+        "pr-faq",
+        "amazon",
+        "writing"
+      ],
+      "origin": "needsbuilder",
+      "output_language": "en"
+    },
     "anatomy": {
       "title": "Anatomy Isometric Figures",
       "summary": "Build crafted, highly detailed isometric SVG figures that explain a technical idea as a real physical object — a dial gauge, a rocket engine on a test stand, an arcade cabinet — with hundreds of precise parts, correct painter's order, calm eased motion, optional WebGL shaders and 3D, and a zero-tolerance geometry audit before anything ships. Needs Node.js 20.10+ and Chrome/Chromium for the checks.",
@@ -170,6 +183,19 @@
         "typography"
       ],
       "origin": "emilkowalski",
+      "output_language": "en"
+    },
+    "april-dunford-positioning": {
+      "title": "April Dunford Positioning",
+      "summary": "Build defensible B2B product positioning, market category strategy, and sales narratives using April Dunford's 5-component positioning methodology. Use to position a product, fix confusing messaging, define a category, differentiate against competitors, or build a positioning canvas.",
+      "category": "Content & Writing",
+      "tags": [
+        "positioning",
+        "b2b",
+        "messaging",
+        "strategy"
+      ],
+      "origin": "needsbuilder",
       "output_language": "en"
     },
     "archify": {
@@ -686,6 +712,19 @@
       "origin": "jeonck",
       "output_language": "ko"
     },
+    "david-ogilvy-copy": {
+      "title": "David Ogilvy Copy",
+      "summary": "Write high-converting, fact-driven marketing copy, landing pages, launch emails and paid ads modeled on David Ogilvy's direct-response craft — specifics instead of SaaS fluff.",
+      "category": "Content & Writing",
+      "tags": [
+        "copywriting",
+        "marketing",
+        "direct-response",
+        "ads"
+      ],
+      "origin": "needsbuilder",
+      "output_language": "en"
+    },
     "design": {
       "title": "Design Direction",
       "summary": "Art direction and visual design decisions for product work, backed by the Pro Max reference data.",
@@ -748,6 +787,19 @@
       "origin": "openclaw",
       "output_language": "en"
     },
+    "dieter-rams-ui": {
+      "title": "Dieter Rams UI",
+      "summary": "Design and audit digital product interfaces using Dieter Rams's Ten Principles of Good Design — restrained, honest, high-clarity UI specs, HTML/CSS implementations, and prioritized subtraction audits that remove clutter rather than add polish.",
+      "category": "Design & UI",
+      "tags": [
+        "ui-design",
+        "minimalism",
+        "design-principles",
+        "audit"
+      ],
+      "origin": "needsbuilder",
+      "output_language": "en"
+    },
     "disaster-planning": {
       "title": "Disaster Planning",
       "summary": "Create pragmatic disaster plans: prestaging, DR tests, roles, and scenario playbooks from Building Secure & Reliable Systems. Use for DR programs and wide-scale outage preparedness.",
@@ -806,6 +858,19 @@
         "quality"
       ],
       "origin": "tradermonty",
+      "output_language": "en"
+    },
+    "edward-tufte-charts": {
+      "title": "Edward Tufte Charts",
+      "summary": "Build high-density, zero-chartjunk data visualizations and inline HTML/SVG charts on Edward Tufte's principles — direct-labeled line charts, slopegraphs, sparkline tables, small multiples, verified by a local SVG chartjunk linter.",
+      "category": "Design & UI",
+      "tags": [
+        "data-viz",
+        "charts",
+        "svg",
+        "tufte"
+      ],
+      "origin": "needsbuilder",
       "output_language": "en"
     },
     "effective-troubleshooting": {
@@ -1315,6 +1380,19 @@
       "origin": "jeonck",
       "output_language": "ko"
     },
+    "mckinsey-deck": {
+      "title": "McKinsey Deck",
+      "summary": "Build rigorous, executive-ready consulting decks and strategy presentations on McKinsey & Company frameworks — SCQA storyline, MECE breakdown, waterfall bridge exhibits, and Action Titles backed by data instead of vague corporate slides.",
+      "category": "Design & UI",
+      "tags": [
+        "consulting",
+        "strategy",
+        "slides",
+        "mece"
+      ],
+      "origin": "needsbuilder",
+      "output_language": "en"
+    },
     "mcp-builder": {
       "title": "MCP Builder",
       "summary": "Build high-quality MCP servers that expose external APIs to LLMs through well-designed tools — in Python (FastMCP) or Node/TypeScript (MCP SDK).",
@@ -1377,6 +1455,19 @@
         "foundations"
       ],
       "origin": "mawero83",
+      "output_language": "en"
+    },
+    "mrbeast-retention-script": {
+      "title": "MrBeast Retention Script",
+      "summary": "Write high-retention YouTube video packaging, timestamped retention maps, and two-column spoken/visual scripts on principles inspired by MrBeast (Jimmy Donaldson) — hooks, pacing audits, title and thumbnail packaging.",
+      "category": "Media & Video",
+      "tags": [
+        "youtube",
+        "scriptwriting",
+        "retention",
+        "video"
+      ],
+      "origin": "needsbuilder",
       "output_language": "en"
     },
     "nalsd-system-design": {
@@ -1534,6 +1625,19 @@
       "origin": "mawero83",
       "output_language": "en"
     },
+    "paul-graham-essay": {
+      "title": "Paul Graham Essay",
+      "summary": "Write clear, discovery-driven essays in the Paul Graham style — plain spoken prose, counter-intuitive openings, honest self-interrogation and concrete examples, stripped of corporate jargon and LinkedIn cliches.",
+      "category": "Content & Writing",
+      "tags": [
+        "essay",
+        "writing",
+        "paul-graham",
+        "prose"
+      ],
+      "origin": "needsbuilder",
+      "output_language": "en"
+    },
     "pick-ui-library": {
       "title": "Pick a UI Library",
       "summary": "Pick the right frontend library for the task from a curated, opinionated list — numbers, OTP inputs, charts, command menus, virtualization, drag and drop, toasts, state and styling. Explicit invocation only.",
@@ -1544,6 +1648,19 @@
         "selection"
       ],
       "origin": "emilkowalski",
+      "output_language": "en"
+    },
+    "pixar-story-spine": {
+      "title": "Pixar Story Spine",
+      "summary": "Craft emotionally resonant stories, brand films, product launch narratives and founder keynotes using the 8-beat Story Spine and Pixar storytelling principles inspired by Emma Coats' 22 Rules.",
+      "category": "Content & Writing",
+      "tags": [
+        "storytelling",
+        "narrative",
+        "pixar",
+        "brand-film"
+      ],
+      "origin": "needsbuilder",
       "output_language": "en"
     },
     "platform-engineering-sre": {
@@ -1900,6 +2017,19 @@
         "ai"
       ],
       "origin": "mawero83",
+      "output_language": "en"
+    },
+    "steve-jobs-keynote": {
+      "title": "Steve Jobs Keynote",
+      "summary": "Craft high-impact product launch keynotes, pitch decks and visual HTML presentations inspired by Steve Jobs and Apple keynote storytelling — one-slide-one-message, a villain-to-hero arc, and a bundled zero-dependency overflow/word-density verifier.",
+      "category": "Design & UI",
+      "tags": [
+        "keynote",
+        "presentation",
+        "slides",
+        "storytelling"
+      ],
+      "origin": "needsbuilder",
       "output_language": "en"
     },
     "stitch-skill": {
