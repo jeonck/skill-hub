@@ -341,6 +341,17 @@ scaffolding/validation tooling at the repo root are not:
   skills/pixar-story-spine
   skills/steve-jobs-keynote
 
+skills/cad is copied from https://github.com/earthtojake/text-to-cad
+(Copyright (c) 2026 Thompson Labs LLC) at commit 644b13f and is likewise
+licensed under the MIT License, keeping a copy of that repository's LICENSE.
+Only skills/cad/ (SKILL.md + references/) is mirrored; that monorepo also
+ships 8 sibling skills (engineering-drawing, fea, implicits, pcb, print3d,
+render, robot-simulation, sendcutsend) and the actual `cad` CLI/server
+(a separate Python + Node product with its own apps/ backend) that none of
+this is -- the skill drives a `cad` CLI installed separately
+(`uv tool install --force cad`), which this catalog does not and cannot
+vendor.
+
 skills/archify is copied from https://github.com/tt-a1i/archify
 (Copyright (c) 2026 tt-a1i) and is likewise licensed under the MIT License,
 keeping its original LICENSE file.

@@ -45,7 +45,7 @@ cp -r skill-hub/skills/* ~/.claude/skills/
 
 <!-- icons:start -->
 
-192 skills, one glyph each. Click any name for its install command.
+193 skills, one glyph each. Click any name for its install command.
 
 ### Automation Pipelines
 
@@ -119,6 +119,7 @@ cp -r skill-hub/skills/* ~/.claude/skills/
 | <img src="assets/icons/steve-jobs-keynote.svg" width="22" alt=""> | [**Steve Jobs Keynote**](https://skill.metacog.co.kr/s/steve-jobs-keynote/)<br>`steve-jobs-keynote` | Craft high-impact product launch keynotes, pitch decks and visual HTML presentations inspired by Steve Jobs and Apple keynote storytelling — one-slide-one-message, a villain-to-hero arc, and a bundled zero-dependency overflow/word-density verifier. |
 | <img src="assets/icons/stitch-skill.svg" width="22" alt=""> | [**Stitch Design Taste**](https://skill.metacog.co.kr/s/stitch-skill/)<br>`stitch-skill` | Generate agent-friendly DESIGN.md files for Google Stitch — strict typography, calibrated color, asymmetric layouts, perpetual micro-motion and GPU-friendly performance rules. |
 | <img src="assets/icons/slides.svg" width="22" alt=""> | [**Strategic Slides**](https://skill.metacog.co.kr/s/slides/)<br>`slides` | Build HTML presentations with Chart.js, design tokens, responsive layouts and copywriting formulas chosen per slide's job. |
+| <img src="assets/icons/cad.svg" width="22" alt=""> | [**Text-to-CAD**](https://skill.metacog.co.kr/s/cad/)<br>`cad` | Design and edit parametric 3D CAD — parts, assemblies, mechanisms, 2D cut profiles — as build123d Python, shown live in the text-to-cad viewer. Inspect, measure, animate, export (STEP/STL/3MF/GLB/DXF) and run design-for-manufacture checks (CNC, sheet metal, injection molding, 3D printing) against a running model, not a static file. Needs the separately-installed `cad` CLI (`uv tool install cad`). |
 | <img src="assets/icons/theme-factory.svg" width="22" alt=""> | [**Theme Factory**](https://skill.metacog.co.kr/s/theme-factory/)<br>`theme-factory` | Style any artifact — slides, docs, reports, landing pages — with one of 10 preset color/font themes, or generate a new theme on the fly. |
 | <img src="assets/icons/ui-styling.svg" width="22" alt=""> | [**UI Styling**](https://skill.metacog.co.kr/s/ui-styling/)<br>`ui-styling` | Build accessible interfaces with shadcn/ui on Radix + Tailwind — themes, dark mode, responsive layout and consistent styling patterns. |
 | <img src="assets/icons/ui-ux-pro-max.svg" width="22" alt=""> | [**UI/UX Pro Max**](https://skill.metacog.co.kr/s/ui-ux-pro-max/)<br>`ui-ux-pro-max` | Design intelligence for web, mobile and desktop interfaces — a searchable local corpus of 79 styles, 192 palettes, 74 font pairings, 119 UX guidelines, GSAP presets and per-stack implementation notes. |

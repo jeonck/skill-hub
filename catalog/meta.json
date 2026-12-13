@@ -418,6 +418,19 @@
       "origin": "jeonck",
       "output_language": "en"
     },
+    "cad": {
+      "title": "Text-to-CAD",
+      "summary": "Design and edit parametric 3D CAD — parts, assemblies, mechanisms, 2D cut profiles — as build123d Python, shown live in the text-to-cad viewer. Inspect, measure, animate, export (STEP/STL/3MF/GLB/DXF) and run design-for-manufacture checks (CNC, sheet metal, injection molding, 3D printing) against a running model, not a static file. Needs the separately-installed `cad` CLI (`uv tool install cad`).",
+      "category": "Design & UI",
+      "tags": [
+        "cad",
+        "build123d",
+        "3d-modeling",
+        "manufacturing"
+      ],
+      "origin": "earthtojake",
+      "output_language": "en"
+    },
     "canarying-releases": {
       "title": "Canarying Releases",
       "summary": "Design and evaluate canaries: metrics, blast radius, abort criteria, and automation from the SRE Workbook. Use before risky prod changes and when building progressive delivery.",

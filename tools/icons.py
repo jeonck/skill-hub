@@ -171,6 +171,8 @@ ICONS: dict[str, str] = {
     "essay-lines": '<path d="M5 4.5h14v15H5z"/><path d="M8 9h8M8 12h8M8 15h5"/>',
     "story-arc": '<path d="M3.5 17c3-7 6-11.5 8.5-11.5S17 10 20.5 17"/><circle cx="12" cy="5.5" r="1.3" fill="currentColor" stroke="none"/><circle cx="3.5" cy="17" r="1.1" fill="currentColor" stroke="none"/><circle cx="20.5" cy="17" r="1.1" fill="currentColor" stroke="none"/>',
     "keynote-stage": '<rect x="2.5" y="5" width="19" height="13" rx="1.5"/><path d="M12 7.5a5 5 0 014.3 7.6"/><circle cx="12" cy="7.5" r="1" fill="currentColor" stroke="none"/><path d="M7 17.5h10"/>',
+    "caliper": '<path d="M3.5 7.5h17v3h-17z"/><path d="M5 10.5v9M8.5 10.5v6M12 10.5v7.5M15.5 10.5v5M19 10.5v9"/>'
+               '<path d="M3.5 19.5h3M17.5 19.5h3"/>',
     # ---- review / browser control
     "review-comment": '<path d="M4 5.5h10M4 9.5h7M4 13.5h5"/>'
                       '<path d="M13.5 20.5l-3.2 1 1-3.2 6.1-6.1a1.6 1.6 0 012.2 2.2l-6.1 6.1z"/>',
@@ -387,6 +389,7 @@ ICONS: dict[str, str] = {
 
 # Skill slug -> icon key. Every skill in the catalog must appear here.
 SKILL_ICONS: dict[str, str] = {
+    "cad": "caliper",
     "amazon-6pager": "doc-dense",
     "april-dunford-positioning": "positioning-star",
     "david-ogilvy-copy": "ad-headline",
