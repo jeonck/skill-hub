@@ -1092,6 +1092,22 @@
       "origin": "mawero83",
       "output_language": "en"
     },
+    "health-vietnam": {
+      "title": "Health Vietnam Clinical & Nutrition Skills",
+      "summary": "5 CC BY 4.0 clinical Q&A, lab result interpretation, WHO Asia-Pacific nutrition, maternal/sleep wellness, and 8-language Southeast Asia health navigation skills paired with zero-auth Remote MCP (https://healthvietnam.com/mcp). Installable via npx skills add healthvietnam/healthvietnam.com.",
+      "category": "Research",
+      "tags": [
+        "health",
+        "medical",
+        "nutrition",
+        "mcp",
+        "multilingual"
+      ],
+      "origin": "external",
+      "output_language": "en",
+      "external_url": "https://github.com/healthvietnam/healthvietnam.com",
+      "external_note": "5 evidence-referenced SKILL.md skills (CC BY 4.0) with a zero-auth Streamable HTTP MCP endpoint; informational only, linked upstream."
+    },
     "hextra-kb-builder": {
       "title": "Hextra KB Builder",
       "summary": "Initialize a technical knowledge base on Hugo's Hextra theme with Mermaid, LaTeX and search, wired for GitHub Pages deployment.",
