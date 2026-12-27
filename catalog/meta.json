@@ -1043,6 +1043,19 @@
       "origin": "leopard627",
       "output_language": "ko"
     },
+    "frontend-design": {
+      "title": "Frontend Design",
+      "summary": "Anthropic's own guidance for distinctive, intentional visual design — approach it as a design-studio lead whose client has already rejected templated proposals. Names the specific tells of AI-generated pages (the #D97757 terracotta-on-cream default, numbered 01/02 eyebrows on non-sequential content, fade-and-slide-up on every section) and works in two passes: a short token/layout plan reviewed against the brief for genuine distinctiveness, then code.",
+      "category": "Design & UI",
+      "tags": [
+        "frontend",
+        "visual-design",
+        "anti-slop",
+        "typography"
+      ],
+      "origin": "anthropic",
+      "output_language": "en"
+    },
     "gemini-frontend-design": {
       "title": "Gemini Frontend Design",
       "summary": "Google Gemini's own frontend design checklist — commit to a tailored visual direction instead of the default beige/dark-neon reflex, match the opening screen to the format (skip the hero on docs/dashboards, abandon the 50/50 hero template when one is earned), 3-font-size typography discipline, and a pre-delivery checklist that screenshots desktop + mobile before calling it done.",
@@ -2301,6 +2314,21 @@
       ],
       "origin": "vincentwei",
       "output_language": "en"
+    },
+    "web-design-guidelines": {
+      "title": "Web Design Guidelines",
+      "summary": "Vercel's UI-review skill: reads a pinned, SHA-256-verified snapshot of the Web Interface Guidelines (accessibility, forms, focus states, typography, dark mode and more) and checks given files against it, output as terse file:line findings. Not mirrored here — the repo ships no LICENSE file anywhere, so this catalog cannot redistribute it; install from upstream.",
+      "category": "Design & UI",
+      "tags": [
+        "accessibility",
+        "ui-review",
+        "vercel",
+        "checklist"
+      ],
+      "origin": "external",
+      "output_language": "en",
+      "external_url": "https://github.com/vercel-labs/agent-skills",
+      "external_note": "Upstream publishes no licence, so the files are not mirrored here."
     },
     "webapp-testing": {
       "title": "Web App Testing",
